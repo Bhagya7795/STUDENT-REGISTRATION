@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lexend', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fef08a 0%, #f97316 50%, #4c1d95 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    background: #ffffff;
+    max-width: 480px;
+    width: 100%;
+    padding: 45px;
+    border-radius: 32px;
+    box-shadow: 0 30px 60px rgba(76, 29, 149, 0.25);
+}
+
+h2 {
+    text-align: center;
+    color: #2e1065;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 35px;
+    letter-spacing: -0.5px;
+}
+
+.form-control {
+    margin-bottom: 22px;
+}
+
+.form-control label {
+    display: block;
+    margin-bottom: 6px;
+    color: #6b21a8;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.form-control input,
+.form-control select {
+    width: 100%;
+    padding: 14px 18px;
+    background: #faf5ff;
+    border: 2px solid #f3e8ff;
+    border-radius: 16px;
+    font-size: 14px;
+    color: #2e1065;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.form-control input:focus,
+.form-control select:focus {
+    background: #ffffff;
+    border-color: #d946ef;
+    box-shadow: 0 0 0 4px rgba(217, 70, 239, 0.15);
+}
+
+/* Verification State Accents */
+.form-control.error input,
+.form-control.error select {
+    border-color: #f43f5e;
+    background: #fff1f2;
+}
+
+.form-control.success input,
+.form-control.success select {
+    border-color: #10b981;
+    background: #f0fdf4;
+}
+
+.form-control small {
+    color: #e11d48;
+    font-size: 12px;
+    margin-top: 6px;
+    font-weight: 500;
+    display: none;
+}
+
+.form-control.error small {
+    display: block;
+}
+
+/* Premium Dynamic Action Buttons */
+.btn-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+button {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 18px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #ea580c 0%, #c084fc 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(234, 88, 12, 0.25);
+}
+
+.btn-submit:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(192, 132, 252, 0.4);
+}
+
+.btn-reset {
+    background: #faf5ff;
+    color: #701a75;
+    border: 1px solid #f3e8ff;
+}
+
+.btn-reset:hover {
+    background: #f3e8ff;
+}
+
+.success-box {
+    margin-top: 25px;
+    padding: 14px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #065f46;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    display: none;
+}

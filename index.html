@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Student Registration Form</h2>
+        <form id="registrationForm">
+            <div class="form-control">
+                <label for="username">Full Name</label>
+                <input type="text" id="username" placeholder="Enter your full name">
+                <small class="error-msg"></small>
+            </div>
+
+            <div class="form-control">
+                <label for="email">Email</label>
+                <input type="text" id="email" placeholder="Enter your email">
+                <small class="error-msg"></small>
+            </div>
+
+            <div class="form-control">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" placeholder="Enter 10-digit phone number">
+                <small class="error-msg"></small>
+            </div>
+
+            <div class="form-control">
+                <label for="course">Course</label>
+                <select id="course">
+                    <option value="">-- Select a Course --</option>
+                    <option value="python">Python Full Stack</option>
+                    <option value="java">Java Full Stack</option>
+                    <option value="react">React UI Development</option>
+                </select>
+                <small class="error-msg"></small>
+            </div>
+
+            <div class="form-control">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create a password">
+                <small class="error-msg"></small>
+            </div>
+
+            <div class="form-control">
+                <label for="cpassword">Confirm Password</label>
+                <input type="password" id="cpassword" placeholder="Confirm your password">
+                <small class="error-msg"></small>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit" class="btn-submit">Register</button>
+                <button type="reset" class="btn-reset" id="resetBtn">Reset</button>
+            </div>
+            
+            <div id="successMessage" class="success-box"></div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
